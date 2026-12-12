@@ -1,9 +1,9 @@
 {
   "id": "obsidian-vault-tweaks",
   "name": "Vault Tweaks",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "minAppVersion": "1.5.0",
-  "description": "Tweaks built on this vault's layout: side figures, MOC notes, done marks, exercise checks and counts, the ticket board. Version 1.0.1.",
+  "description": "Tweaks built on this vault's layout: side figures, MOC notes, hidden img folders and CLAUDE.md files, done marks, exercise checks and counts. Version 1.1.0.",
   "author": "Tudor Bularca",
   "isDesktopOnly": false
 }
